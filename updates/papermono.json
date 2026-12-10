@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "size": 1694112,
-  "sha256": "bd2b1e6e887337e01bcc7d757d4ed3072360ba414ecf4a1e1a814fc2cc4901c9",
-  "signature": "CtMPpKbwOZFRyizJ+bBfSxs93fIVNOh+f0YD8tRuOTG9K2oCSBMfWv1R+fJRiCvCeLUZMzCoAZk1xYkJqYouCA==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.0/ficus-paper-0.1.0-papermono.bin",
-  "notes": "First release"
+  "version": "0.1.1",
+  "size": 1694416,
+  "sha256": "840264978cfcac326f7e74439d1241c2f0c44825a3e6e4e953d4ad1536b94f99",
+  "signature": "U/grIQ89vnaBZWqwPQS4JOxoG7Efs+V0EVFZ5UkusnXpghUZCFC8dQ9dmMzQ2FPEupreZPTPIO14d9QIfoGdAw==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.1/ficus-paper-0.1.1-papermono.bin",
+  "notes": "UX improvements"
 }
