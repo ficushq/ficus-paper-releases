@@ -1,8 +1,8 @@
 {
-  "version": "0.1.2",
-  "size": 1695248,
-  "sha256": "0d29fe9f3e352a247db4dc12e95a1215be1bdabc7391d9c1167b48f6763ba4f9",
-  "signature": "3Rd+2vi+KTClX92qhneR6c72HRaJVdqyD0YDKoMVkilj54olWYSIr5J/nFjEe/y6eJ0H1gSttD5RZsPSrquzDg==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.2/ficus-paper-0.1.2-papermono.bin",
-  "notes": "Update fixes"
+  "version": "0.1.3",
+  "size": 1709376,
+  "sha256": "95d03e428699ff82abc596914283af8d059b1234079fa99ec6c48bdabcb1a944",
+  "signature": "7Q23EORpDS/yMOo09nE3zUMWmjIKDhnbNC4sZAmaTsJU5wIAOvNhRZW7myU9sZNtPajp2Sg9C2NjQCGiS3whBA==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.3/ficus-paper-0.1.3-papermono.bin",
+  "notes": "PIN screen lock"
 }
