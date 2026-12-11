@@ -1,8 +1,8 @@
 {
-  "version": "0.1.7",
-  "size": 1718176,
-  "sha256": "0f4bb9385d0f1793e6eebd45dbf0f552ac20505c880d8face8d891522bfff954",
-  "signature": "1HrWAlq3jCfUYbugnjTI3U6Ezu5dVpVxbjgvH0VupQ8D33SNF/P/4M50sLV38i7pJJeBDnJXEoQu7XNce+OlDA==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.7/ficus-paper-0.1.7-papermono.bin",
-  "notes": "Fixes the device running low on memory, which made sync fail"
+  "version": "0.1.8",
+  "size": 1752560,
+  "sha256": "bedb930560d5e8c605ee39ed170c9e044fdcaafcb2e00290772ab154b09a406b",
+  "signature": "ijpAw/cUl1xhBO1DgIG2CL+GWi3eALTafFrqY1MdqvGwpFV12PTt5XxEeUj9W+Hqfm7r4ET6XV2dFG9+nNMZBA==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.8/ficus-paper-0.1.8-papermono.bin",
+  "notes": "Reviews now show their decision brief: what you are approving, why, risks, limits and what changed, each on its own row. A review has its own conversation with the Assistant: hold the talk button on a review to ask about it, and open the Assistant row to read the answers. Words that fail to send are kept with the review to send again. A second tap to confirm now counts after half a second."
 }
