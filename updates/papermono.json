@@ -1,8 +1,8 @@
 {
-  "version": "0.1.5",
-  "size": 1718032,
-  "sha256": "373fb9bde04a07c5871ca06d7bcae436747dee86dc8048400f47349e31729bfd",
-  "signature": "2iIQ8ekfXe+SIl+KHRT29Rx4BmRenHSVXM7pZJyEcMgCKgV9k+15TgTKjDYsPRmYM/dvBn5XrJiqKO8GcxRHAw==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.5/ficus-paper-0.1.5-papermono.bin",
-  "notes": "Stays responsive during requests; taps register faster; hold the power button to wake"
+  "version": "0.1.6",
+  "size": 1718016,
+  "sha256": "1b4fb168bbbc218c3db20c2fdf03c2d82fba8035667f2166738c1ce563e26c8c",
+  "signature": "LC8t6c5ThN1NZJwuZilw7CULAEPfZBND+DGxcZNqRtcK9YFjd5/WgRCtyX3OtsOtf60uzH/4MUkpLVnQLbP+BA==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.6/ficus-paper-0.1.6-papermono.bin",
+  "notes": "Picking the device up after it was put away always looks for an update, even if it looked a few minutes before"
 }
