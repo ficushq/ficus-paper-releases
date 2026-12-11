@@ -1,8 +1,8 @@
 {
-  "version": "0.1.4",
-  "size": 1711776,
-  "sha256": "66c9e73d3f5725edbc8f8c8d76b74bf259a2ae6d3beb98d2373139fca9c7eca7",
-  "signature": "sHF8I5YFG3LcBFjWVmiOfrT+uleVmOi2NohKUuuv8yul0yGj6gPZChNDtsSnVNXq2bkaE0iRBCowWoHal10aDQ==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.4/ficus-paper-0.1.4-papermono.bin",
-  "notes": "Faster keypad; no freeze on a network without internet; clearer Wi-Fi joining"
+  "version": "0.1.5",
+  "size": 1718032,
+  "sha256": "373fb9bde04a07c5871ca06d7bcae436747dee86dc8048400f47349e31729bfd",
+  "signature": "2iIQ8ekfXe+SIl+KHRT29Rx4BmRenHSVXM7pZJyEcMgCKgV9k+15TgTKjDYsPRmYM/dvBn5XrJiqKO8GcxRHAw==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.1.5/ficus-paper-0.1.5-papermono.bin",
+  "notes": "Stays responsive during requests; taps register faster; hold the power button to wake"
 }
