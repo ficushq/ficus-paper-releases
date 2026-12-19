@@ -1,18 +1,18 @@
 {
   "board": "x4-classic",
   "layout": 2,
-  "version": "0.2.2",
-  "notes": "Fixes for the Xteink X4 Classic. Update now no longer freezes: the install shows its progress and can be cancelled before anything is written. Without Wi-Fi, the reader says so instead of showing a server error, and keeps looking for a saved network. Nothing changes on the PaperMono.",
+  "version": "0.2.3",
+  "notes": "X4 Classic: Settings now has the PaperMono lists for saved Wi-Fi networks and Ficus servers, each server with its own pairing, and the PIN can be changed or removed without a reset. The Cover Grid Home in Reader has a Ficus tab. Pairing renews an expired code by itself. Both devices now confirm that a server really refused a pairing before dropping it.",
   "read": {
-    "size": 5388404,
-    "sha512": "31463fcea14d339f18201353a18377476197205f9dc6fe4a44223b86ac4ab3ac3c9104c2d3d61b07d22195b944fc83726fb3320cd483edafdf0276c1148b90e3",
-    "signature": "S+y6if4BkZyqqy9HZ7qyScE/G+t+BSXkfppjDRp9/Xpc4u3RnAVztNfnVnrgDYZNsysK+pMNy+CD1V3Qc+BkCQ==",
-    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.2/ficus-paper-0.2.2-x4-classic-read.bin"
+    "size": 5390420,
+    "sha512": "fa8918678fc72bb6fc9f8709916a52aaa868e521100ff4a4b5922766100645ff7e0f95b4a6a150426754d2f991d62c42c4d463408908f51180185dfb5fe9bf73",
+    "signature": "50Mv2EbPxzuNk3zTnSPtqWjPcnEtulZDdEA1WowTpxz0jbJ08LZUHJ/LQBk6d+zAp9/pjs0sw7u05oKBGUJ6Ag==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.3/ficus-paper-0.2.3-x4-classic-read.bin"
   },
   "ficus": {
-    "size": 1971188,
-    "sha512": "6757373161968331584b901f92dfe18a4831cfb45e25e5ecf411704b2ee3a496a64d5c2a684547cd67dd417a2c0932b5d6679271815b8d3aac3788d36acd64be",
-    "signature": "DLII2OQb93157K5W7qqsXoqGHsUYbTEvTY1JuYEB7S/XZZ6wjG5ZtVjxCUJkP/XXE4DjbkCBXti1ZxNDghPmBQ==",
-    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.2/ficus-paper-0.2.2-x4-classic-ficus.bin"
+    "size": 1994484,
+    "sha512": "dae81b5d53c0860cb3b55c6860f81c31f2368e9434532cfa3bdda8c5dda2cc22e88d3da498808adc10c054018a950b2333da585bd713c241e04174118e514dbd",
+    "signature": "+ZIUvlbNVdtzHvWFqSLxVtsmFnk4Ug0FaZTnP3+2C360mpR+C9XKjqAN2Mx0JjqG2JfLV6VbbH6diwlqo5OsCw==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.3/ficus-paper-0.2.3-x4-classic-ficus.bin"
   }
 }
