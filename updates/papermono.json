@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
-  "size": 1771648,
-  "sha256": "e543252fe5108dae08dd3eac09f1683f1a9e53a023dd22bd6de5cdeefdcdea60",
-  "signature": "rNxgKLUqmLFxtBuX5jfrSgIcY9wdXJz3BdFats3BtGt5YNPWyPxPix+K9ix3Tl1Dsua4hhJxypQgabL1ujRWAQ==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.2.1/ficus-paper-0.2.1-papermono.bin",
-  "notes": "Both Ficus Paper devices now share one release: the PaperMono and the Xteink X4 Classic. A question row now names the agent and its squad. Home redraws when a review gets an unread answer. A second tap counts after half a second. On the X4 Classic, Ficus now looks and works like the PaperMono, driven by buttons the way CrossPoint is, with Reader in the header, updates over Wi-Fi, and a readable selection."
+  "version": "0.2.2",
+  "size": 1772304,
+  "sha256": "340e21ed4d9af50126dc6ff6cd2375c4289643e319b0541cbfcd0657140e7477",
+  "signature": "yldCMar4gWhTE83WAiC/uwYzRANQ2nNEjzQ81qFvEoTuUcCoDZEIzMEIHS4fthmOTr3BrUsJys8B/cHA6R1zCg==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.2.2/ficus-paper-0.2.2-papermono.bin",
+  "notes": "Fixes for the Xteink X4 Classic. Update now no longer freezes: the install shows its progress and can be cancelled before anything is written. Without Wi-Fi, the reader says so instead of showing a server error, and keeps looking for a saved network. Nothing changes on the PaperMono."
 }
