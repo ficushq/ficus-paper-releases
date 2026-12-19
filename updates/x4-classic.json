@@ -1,0 +1,18 @@
+{
+  "board": "x4-classic",
+  "layout": 2,
+  "version": "0.2.1",
+  "notes": "Both Ficus Paper devices now share one release: the PaperMono and the Xteink X4 Classic. A question row now names the agent and its squad. Home redraws when a review gets an unread answer. A second tap counts after half a second. On the X4 Classic, Ficus now looks and works like the PaperMono, driven by buttons the way CrossPoint is, with Reader in the header, updates over Wi-Fi, and a readable selection.",
+  "read": {
+    "size": 5388052,
+    "sha512": "182ce1e3015aa6f85ee4b0c2e33d2ac1d32b6373606d1478331910a6e981e609211b6d3463ca1fff52cd1cee1cf5ce8914a73e351fcf910882727de8e6d18a27",
+    "signature": "ObttsADKb0TVKlqtLc/eHgEIA7Bgt27igSrQXlkRIGuo8jy1VV6WYtqSyPLr0og7e56wegv+gszETIBlcLsOCw==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.1/ficus-paper-0.2.1-x4-classic-read.bin"
+  },
+  "ficus": {
+    "size": 1949156,
+    "sha512": "40fd8750a6bcb00873a338a295f986ad7377832cafe1dd8553454e9405bf3a44f389dc75bf24c3f88173a5ebcc63b44559ac88b680f95a371d1f8ed7ab8737de",
+    "signature": "2dl2i0ReDAXErGZa6aMETnnXYGPBqqhEmke/62RVky2F++hP/2f2+NxwIvQP080bfP9fH78AaoqS1fvQiNvIDw==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.1/ficus-paper-0.2.1-x4-classic-ficus.bin"
+  }
+}
