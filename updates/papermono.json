@@ -1,8 +1,8 @@
 {
-  "version": "0.2.3",
-  "size": 1773328,
-  "sha256": "3ea5e5a0d13320cccfa53d1a8e39703299e1fbc3d12cbd090159581aa13d6213",
-  "signature": "vbAwz4sxBW7py9OuiMBEcFHQDsvesD++xIh6fMo8LeUzZxVyITxXhJEQj5crOo0sKtKCBYxP/91gVeDRu5KnAA==",
-  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.2.3/ficus-paper-0.2.3-papermono.bin",
-  "notes": "X4 Classic: Settings now has the PaperMono lists for saved Wi-Fi networks and Ficus servers, each server with its own pairing, and the PIN can be changed or removed without a reset. The Cover Grid Home in Reader has a Ficus tab. Pairing renews an expired code by itself. Both devices now confirm that a server really refused a pairing before dropping it."
+  "version": "0.2.4",
+  "size": 1776576,
+  "sha256": "618d3f01090cfdaf70c2c76c6c7809974cfaf52e1b565414322bee05c335e722",
+  "signature": "TWuxGMnuw7O3UT5l2zuO1V6yIOPjFMXSLvqTgmJ7C7WKJy2X73fW0IdaRd/UwYMspvOrhjsXrBJIA7CcR54QAQ==",
+  "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/v0.2.4/ficus-paper-0.2.4-papermono.bin",
+  "notes": "Both devices: when one part of Ficus keeps refusing the device while its pairing still works (for example a proxy), Home now says \"Refused by Ficus or a proxy\", keeps the pairing and retries every 30 seconds; press a key to retry at once. X4 Classic: forgetting a server no longer holds up the buttons; its access is revoked in the background, retried on later connections and given up after 50 tries."
 }
