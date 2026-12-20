@@ -1,18 +1,18 @@
 {
   "board": "x4-classic",
   "layout": 2,
-  "version": "0.2.3",
-  "notes": "X4 Classic: Settings now has the PaperMono lists for saved Wi-Fi networks and Ficus servers, each server with its own pairing, and the PIN can be changed or removed without a reset. The Cover Grid Home in Reader has a Ficus tab. Pairing renews an expired code by itself. Both devices now confirm that a server really refused a pairing before dropping it.",
+  "version": "0.2.4",
+  "notes": "Both devices: when one part of Ficus keeps refusing the device while its pairing still works (for example a proxy), Home now says \"Refused by Ficus or a proxy\", keeps the pairing and retries every 30 seconds; press a key to retry at once. X4 Classic: forgetting a server no longer holds up the buttons; its access is revoked in the background, retried on later connections and given up after 50 tries.",
   "read": {
-    "size": 5390420,
-    "sha512": "fa8918678fc72bb6fc9f8709916a52aaa868e521100ff4a4b5922766100645ff7e0f95b4a6a150426754d2f991d62c42c4d463408908f51180185dfb5fe9bf73",
-    "signature": "50Mv2EbPxzuNk3zTnSPtqWjPcnEtulZDdEA1WowTpxz0jbJ08LZUHJ/LQBk6d+zAp9/pjs0sw7u05oKBGUJ6Ag==",
-    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.3/ficus-paper-0.2.3-x4-classic-read.bin"
+    "size": 5390788,
+    "sha512": "c17b49bf68a825ae960863cef3ed7a581cc661f69b1ebfd1c93adc213d2080621a2fa17e1a7b2db084502619a2a4f91ddc4ed011bf11807b780ab0ec76312fba",
+    "signature": "qOByFfB7SyNOIfkf7F0KMJtgeSGqLaqx9EjORDiq4gdtSGzN3/T4P7IOz2tC4zwML5cNaBc4xJ7ql0aSd7JkBg==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.4/ficus-paper-0.2.4-x4-classic-read.bin"
   },
   "ficus": {
-    "size": 1994484,
-    "sha512": "dae81b5d53c0860cb3b55c6860f81c31f2368e9434532cfa3bdda8c5dda2cc22e88d3da498808adc10c054018a950b2333da585bd713c241e04174118e514dbd",
-    "signature": "+ZIUvlbNVdtzHvWFqSLxVtsmFnk4Ug0FaZTnP3+2C360mpR+C9XKjqAN2Mx0JjqG2JfLV6VbbH6diwlqo5OsCw==",
-    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.3/ficus-paper-0.2.3-x4-classic-ficus.bin"
+    "size": 2000292,
+    "sha512": "8bf9f1bf22b1489a9628384901c598be24757479459b9aca08051917cb86b612688529dadc75c721992c1f7555c0aef705eb23396b201063c9621d30963c10ea",
+    "signature": "52h+UEFaAHLg9CCh7SJ/xDyG6p4So9ubuILKpJl60TdUJy97rqU5JwHY3uprv7mBudlhyzHAJ/KuzqZX06EFAw==",
+    "url": "https://github.com/ficushq/ficus-paper-releases/releases/download/x4-classic-v0.2.4/ficus-paper-0.2.4-x4-classic-ficus.bin"
   }
 }
